@@ -1,0 +1,80 @@
+.contacte {
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 20px;
+}
+
+.contacte-etiqueta {
+    margin-bottom: 8px;
+}
+
+.contacte h2 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.contacte-intro {
+    color: #55554F;
+    margin-bottom: 25px;
+}
+
+.contacte-formulari {
+    padding: 25px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+}
+
+.contacte-formulari label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.contacte-formulari input,
+.contacte-formulari textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.contacte-formulari textarea {
+    height: 90px;
+}
+
+.contacte-formulari button {
+    padding: 12px 20px;
+    background-color: #1D1D1B;
+    color: white;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contacte-formulari button:hover {
+    background-color: #F58220;
+}
+
+.contacte-consentiment input {
+    width: auto;
+}
+
+.contacte-consentiment a {
+    color: #1D1D1B;
+}
+
+.privadesa {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.privadesa h2 {
+    margin-bottom: 12px;
+}
+
+.privadesa p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
