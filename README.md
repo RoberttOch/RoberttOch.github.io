@@ -31,6 +31,6 @@ Per publicar el lloc, activa GitHub Pages a **Settings → Pages** i selecciona 
 - Font Awesome per a les icones
 - Excalidraw per al prototip
 
-## MOCKUP
+## Prototip visual
 
-![Mockup de Unboxd](mokup/mockup-final.png)
+![Prototip visual de Unboxd](mokup/mockup-final.png)
