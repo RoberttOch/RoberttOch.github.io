@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unboxd - Caixes misterioses</title>
+    <meta name="description"
+        content="Tria una caixa sorpresa d'Unboxd: videojocs, terror o menjar. Descobreix les categories i troba la teva pròxima sorpresa.">
+    <meta name="author" content="Unboxd">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#F8F5EE">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="assets/logos/favicon.svg">
+    <link rel="stylesheet" href="css/navegacio.css">
+    <link rel="stylesheet" href="css/pagina_incial.css">
+    <link rel="stylesheet" href="css/caixes.css">
+    <link rel="stylesheet" href="css/sobre-nosaltres.css">
+    <link rel="stylesheet" href="css/contacte.css">
+    <link rel="stylesheet" href="css/footer.css">
+</head>
+
+<body>
+
+    <header class="header" itemscope itemtype="https://schema.org/Organization">
+        <meta itemprop="name" content="Unboxd">
+        <nav class="navbar" aria-label="Navegació principal">
+            <a href="index.html" class="logo" itemprop="url">
+                <img src="assets/logos/unboxd-logo.png" alt="Unboxd" itemprop="logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Inici</a></li>
+                <li><a href="#cajas">Caixes</a></li>
+                <li><a href="#nosaltres">Nosaltres</a></li>
+                <li><a href="#contacte">Contacte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Obre una caixa. <span>Descobreix què hi ha.</span></h1>
+
+                <p>
+                    Tria la categoria que més t'agradi i nosaltres preparem la caixa.
+                    Tu només has d'obrir-la i descobrir què hi ha dins.
+                </p>
+
+                <a href="#cajas" class="hero-btn">
+                    Veure les caixes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <div class="hero-img">
+                <img src="assets/imatges/imatge-hero.png" alt="Caixa sorpresa Unboxd">
+            </div>
+        </section>
+
+        <section class="caixes" id="cajas">
+            <h2>Les nostres caixes</h2>
+            <p class="caixes-subtitol">
+                Hi ha caixes de videojocs, de terror i de menjar. Dona un cop d'ull a cada categoria i tria la que et
+                faci
+                més gràcia.
+            </p>
+
+            <input type="radio" name="categoria" id="gamer" checked>
+            <input type="radio" name="categoria" id="terror">
+            <input type="radio" name="categoria" id="menjar">
+
+            <div class="caixes-tabs">
+                <label for="gamer">Gamer</label>
+                <label for="terror">Terror</label>
+                <label for="menjar">Menjar</label>
+            </div>
+
+            <div class="caixes-contingut">
+
+                <div class="caixes-grid categoria-gamer">
+
+                    <article class="caixa-card">
+                        <div class="caixa-imatge">
+                            <img src="assets/imatges/caixes/gamer/caixa-gamer-1.png" alt="Caixa Gamer Starter">
+                        </div>
+                        <div class="caixa-info">
+                            <h3>Gamer Starter</h3>
+                            <p>Si t'agraden els videojocs i vols provar una caixa sorpresa, aquesta és una bona manera
+                                de
+                                començar.</p>
+                        </div>
+                    </article>
+
+                    <article class="caixa-card">
+                        <div class="caixa-imatge">
+                            <img src="assets/imatges/caixes/gamer/caixa-gamer-2.png" alt="Caixa Gamer Pro">
+                        </div>
+                        <div class="caixa-info">
+                            <h3>Gamer Pro</h3>
+                            <p>Per a qui sempre troba una estona per jugar i té ganes de descobrir alguna cosa nova.</p>
+                        </div>
+                    </article>
+
+                    <article class="caixa-card">
+                        <div class="caixa-imatge">
+                            <img src="assets/imatges/caixes/gamer/caixa-gamer-3.png" alt="Caixa Gamer Legend">
+                        </div>
+                        <div class="caixa-info">
+                            <h3>Gamer Legend</h3>
+                            <p>Pensada per a qui coneix els jocs de sempre i també està pendent de les novetats.</p>
+                        </div>
+                    </article>
+
+                    <article class="caixa-card">
+                        <div class="caixa-imatge">
+                            <img src="assets/imatges/caixes/gamer/caixa-gamer-4.png" alt="Caixa Gamer Ultimate">
+                        </div>
+                        <div class="caixa-info">
+                            <h3>Gamer Ultimate</h3>
+                            <p>L'opció més gran de la categoria gamer, per a qui no es conforma amb una sorpresa petita.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="caixes-grid categoria-terror">
+
+                    <article class="caixa-card">
+                        <div class="caixa-imatge">
+                            <img src="assets/imatges/caixes/terror/caixa-terror-1.png" alt="Caixa Terror Misteri">
+                        </div>
+                        <div class="caixa-info">
+                            <h3>Misteri Fosc</h3>
+                            <p>Una primera sorpresa per entrar en l'ambient del terror sense saber què trobaràs a dins.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="caixa-card">
+                        <div class="caixa-imatge">
+                            <img src="assets/imatges/caixes/terror/caixa-terror-2.png" alt="Caixa Terror Fantasma">
+                        </div>
+                        <div class="caixa-info">
+                            <h3>Nit de Fantasmes</h3>
+                            <p>Si t'agraden les històries de fantasmes, aquesta caixa és per obrir-la una nit
+                                tranquil·la.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="caixa-card">
+                        <div class="caixa-imatge">
+                            <img src="assets/imatges/caixes/terror/caixa-terror-3.png" alt="Caixa Terror Maleïda">
+                        </div>
+                        <div class="caixa-info">
+                            <h3>Caixa Maleïda</h3>
+                            <p>Una caixa per a qui gaudeix amb les pel·lícules de por i no s'espanta fàcilment.</p>
+                        </div>
+                    </article>
+
+                    <article class="caixa-card">
+                        <div class="caixa-imatge">
+                            <img src="assets/imatges/caixes/terror/caixa-terror-4.png" alt="Caixa Terror Foscor">
+                        </div>
+                        <div class="caixa-info">
+                            <h3>Foscor Extrema</h3>
+                            <p>La proposta més fosca de la categoria. Guarda-la per a una nit en què et vingui de gust
+                                passar por.</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="caixes-grid categoria-menjar">
+
+                    <article class="caixa-card">
+                        <div class="caixa-imatge">
+                            <img src="assets/imatges/caixes/menjar/caixa-menjar-1.png" alt="Caixa Food Mix">
+                        </div>
+                        <div class="caixa-info">
+                            <h3>Food Mix</h3>
+                            <p>Una barreja de coses per picar i tastar. Ideal si no saps mai què triar.</p>
+                        </div>
+                    </article>
+
+                    <article class="caixa-card">
+                        <div class="caixa-imatge">
+                            <img src="assets/imatges/caixes/menjar/caixa-menjar-2.png" alt="Caixa Sweet Box">
+                        </div>
+                        <div class="caixa-info">
+                            <h3>Sweet Box</h3>
+                            <p>Si sempre mires primer les postres, aquesta caixa reuneix sorpreses per als més
+                                llaminers.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="caixa-card">
+                        <div class="caixa-imatge">
+                            <img src="assets/imatges/caixes/menjar/caixa-menjar-3.png" alt="Caixa World Flavors">
+                        </div>
+                        <div class="caixa-info">
+                            <h3>World Flavors</h3>
+                            <p>Per provar sabors que no acostumes a trobar cada dia i descobrir algun nou favorit.</p>
+                        </div>
+                    </article>
+
+                    <article class="caixa-card">
+                        <div class="caixa-imatge">
+                            <img src="assets/imatges/caixes/menjar/caixa-menjar-4.png" alt="Caixa Snack Surprise">
+                        </div>
+                        <div class="caixa-info">
+                            <h3>Snack Surprise</h3>
+                            <p>Una caixa de snacks per tenir a mà quan et vingui de gust fer una pausa.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="nosaltres" id="nosaltres">
+            <div class="nosaltres-contingut">
+                <div class="nosaltres-text">
+                    <span class="nosaltres-etiqueta">NOSALTRES</span>
+                    <h2>Ens agraden les sorpreses.</h2>
+                    <p>Hem creat Unboxd perquè ens agrada aquell moment d'obrir un paquet sense saber què hi trobaràs.
+                        Una
+                        caixa pot convertir un dia qualsevol en una estona diferent.</p>
+                    <p>Tu tries la categoria que et ve més de gust. Nosaltres preparem la caixa i deixem que la resta
+                        sigui
+                        una sorpresa fins que l'obris.</p>
+                    <a class="nosaltres-boto" href="#cajas">
+                        Veure les caixes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <div class="nosaltres-imatge">
+                    <img src="assets/imatges/imatge-nosaltres.png" alt="Caixa Unboxd oberta" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="contacte" id="contacte">
+            <p class="contacte-etiqueta">CONTACTE</p>
+            <h2>Parlem?</h2>
+            <p class="contacte-intro">Si tens algun dubte sobre les caixes o ens vols fer una proposta, escriu-nos amb
+                el
+                formulari. Et respondrem tan aviat com puguem.</p>
+
+            <form class="contacte-formulari">
+                <label for="contacte-nom">Nom</label>
+                <input id="contacte-nom" name="nom" type="text" autocomplete="name" placeholder="El teu nom" required>
+
+                <label for="contacte-email">Correu electrònic</label>
+                <input id="contacte-email" name="email" type="email" autocomplete="email" placeholder="nom@exemple.com"
+                    required>
+
+                <label for="contacte-assumpte">Assumpte</label>
+                <input id="contacte-assumpte" name="assumpte" type="text" placeholder="De què vols parlar?" required>
+
+                <label for="contacte-missatge">Missatge</label>
+                <textarea id="contacte-missatge" name="missatge" rows="5" placeholder="Escriu el missatge..."
+                    required></textarea>
+
+                <label class="contacte-consentiment">
+                    <input id="consentiment" type="checkbox" name="consentiment" required>
+                    <span>He llegit i accepto la <a href="privadesa.html">política de privadesa</a>.</span>
+                </label>
+
+                <button type="submit">ENVIAR MISSATGE</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-contenidor">
+            <div class="footer-columna">
+                <p class="footer-text">Caixes sorpresa per descobrir alguna cosa nova.</p>
+                <p class="footer-copy">&copy; 2026 Unboxd. Tots els drets reservats.</p>
+            </div>
+            <div class="footer-columna">
+                <nav aria-label="Navegació del peu de pàgina">
+                    <a href="index.html">Inici</a>
+                    <a href="#cajas">Caixes</a>
+                    <a href="#nosaltres">Nosaltres</a>
+                    <a href="#contacte">Contacte</a>
+                    <a href="privadesa.html">Privadesa</a>
+                </nav>
+                <address class="footer-contacte">
+                    <a href="mailto:contacte@unboxd.es"><i class="fa-regular fa-envelope" aria-hidden="true"></i> contacte@unboxd.es</a>
+                    <a href="tel:+34930123456"><i class="fa-solid fa-phone" aria-hidden="true"></i> +34 930 12 34 56</a>
+                </address>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

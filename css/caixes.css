@@ -1,0 +1,105 @@
+.caixes {
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 20px;
+}
+
+.caixes h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.caixes-subtitol {
+    color: #55554F;
+    margin-bottom: 25px;
+}
+
+.caixes input[type="radio"] {
+    display: none;
+}
+
+.caixes-tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.caixes-tabs label {
+    padding: 10px 24px;
+    border: 1px solid #1D1D1B;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#gamer:checked~.caixes-tabs label[for="gamer"],
+#terror:checked~.caixes-tabs label[for="terror"],
+#menjar:checked~.caixes-tabs label[for="menjar"] {
+    background-color: #1D1D1B;
+    color: white;
+}
+
+.caixes-grid {
+    display: none;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+#gamer:checked~.caixes-contingut .categoria-gamer,
+#terror:checked~.caixes-contingut .categoria-terror,
+#menjar:checked~.caixes-contingut .categoria-menjar {
+    display: grid;
+}
+
+.caixa-card {
+    background-color: white;
+    border: 1px solid #DFDBD2;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.caixa-imatge {
+    height: 200px;
+    padding: 15px;
+    background-color: #F3EFE7;
+}
+
+.caixa-imatge img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.caixa-info {
+    padding: 15px;
+}
+
+.caixa-info h3 {
+    margin-bottom: 8px;
+}
+
+.caixa-info p {
+    color: #55554F;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.caixes-tabs label:hover {
+    background-color: #1D1D1B;
+    color: white;
+}
+
+@media (max-width: 900px) {
+    .caixes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .caixes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .caixes-tabs {
+        flex-wrap: wrap;
+    }
+}

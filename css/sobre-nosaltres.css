@@ -1,0 +1,48 @@
+.nosaltres {
+    padding: 70px 20px;
+}
+
+.nosaltres-contingut {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.nosaltres-text,
+.nosaltres-imatge {
+    width: 50%;
+}
+
+.nosaltres-etiqueta {
+    color: #C75C08;
+    font-weight: bold;
+}
+
+.nosaltres-text h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.nosaltres-text p {
+    color: #55554F;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.nosaltres-imatge img {
+    width: 100%;
+}
+
+@media (max-width: 700px) {
+    .nosaltres-contingut {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .nosaltres-text,
+    .nosaltres-imatge {
+        width: 100%;
+    }
+}

@@ -1,0 +1,19 @@
+.privadesa {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.privadesa h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.privadesa h2 {
+    margin: 24px 0 8px;
+}
+
+.privadesa p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
